@@ -1,0 +1,121 @@
+@media (max-width: 475px) {
+    .container {
+        padding: 0 20px;
+    }
+    .header-container {
+        flex-direction: column;
+        gap: 8px;
+        align-items: flex-start;
+    }
+    .header {
+        padding-top: 20px;
+    }
+    .offset:not(:last-child) {
+        padding-bottom: 22px;
+    }
+    .hero-content {
+        gap: 14px;
+    }
+    .hero-title {
+        font-size: 24px;
+        line-height: 112%;
+    }
+    .hero-descr {
+        font-size: 15px;
+        line-height: 145%;
+    }
+    .hero-btn {
+        padding: 12px 22px;
+        font-size: 15px;
+        font-weight: 600;
+    }
+    .atmosphere-text {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+    .hero-descr {
+        font-size: 14px;
+        line-height: 100%;
+    }
+    .slider-container {
+        gap: 8px;
+        position: relative;
+    }
+    .slider-slide {
+        width: 100%;
+    }
+    .slider-slide img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+    /* Кнопки поверх картинки */
+    .slider-prev,
+    .slider-next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 32px;
+        height: 32px;
+        font-size: 18px;
+        z-index: 10;
+    }
+    .slider-prev {
+        left: 10px;
+    }
+    .slider-next {
+        right: 10px;
+    }
+    .slider-dots {
+        gap: 7px;
+        margin-top: 10px;
+    }
+    .dot {
+        width: 7px;
+        height: 7px;
+    }
+    .often-questions-title {
+        font-size: 20px;
+    }
+    .accordion-header {
+        font-size: 15px;
+    }
+    .accordion {
+        gap: 12px;
+    }
+    .booking-container {
+        padding: 20px;
+        gap: 14px;
+    }
+    .booking-title {
+        font-size: 20px;
+    }
+    .booking-descr {
+        font-size: 13px;
+        line-height: 145%;
+    }
+    .form-label {
+        font-size: 12px;
+    }
+    .booking-form {
+        gap: 14px;
+    }
+    .submit-btn {
+        padding: 12px 28px;
+    }
+    .modal {
+        padding: 24px 24px;
+        max-width: 311px;
+        gap: 14px;
+    }
+    .modal-title {
+        font-size: 20px;
+    }
+    .modal-descr {
+        font-size: 14px;
+    }
+    .modal-btn {
+        padding: 10px 22px;
+    }
+}

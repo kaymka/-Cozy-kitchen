@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Уютная кухня</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+    <header class="header offset">
+        <div class="container flex header-container">
+            <div class="header-logo flex">
+                <img src="img/Logo.svg" alt="Уютная кухня" class="logo">
+                <span class="logo-text-first">Уютная</span>
+                <span class="logo-text-second">кухня</span>
+            </div>
+            <nav class="header-nav" aria-label="Основное меню">
+                <a href="#menu-stub" class="header-nav-link-menu">Меню</a>
+                <a href="#booking-form" class="header-nav-link-booking">К&nbsp;бронированию</a>
+            </nav>
+        </div>
+    </header>
+    <main class="main">
+        <div class="container">
+            <section id="hero" class="hero offset">
+                <div class="section-container">
+                    <div class="hero-content flex">
+                        <div class="hero-image-wrapper">
+                            <picture>
+                                <source media="(max-width: 475px)" srcset="img/heroImgM.jpg">
+                                <source media="(min-width: 476px)" srcset="img/hero-image.jpg">
+                                <img class="hero-image" src="img/hero-image.jpg" alt="Вид кафе изнутри">
+                            </picture>
+                        </div>
+                        <h1 class="hero-title">Домашняя кухня в&nbsp;центре города</h1>
+                        <p class="desc hero-descr desc">Бронируйте стол онлайн&nbsp;&mdash; мы&nbsp;подготовим всё к&nbsp;вашему приходу.</p>
+                        <button class="hero-btn btn btn-reset" data-scroll-to="#booking-form">Забронировать стол</button>
+                    </div>
+                </div>
+            </section>
+            <div class="offset">
+                <p class="desc atmosphere-text">
+                    Нравится атмосфера?
+                    <a href="#booking-form" class="atmosphere-link">перейти к&nbsp;форме бронирования</a>
+                </p>
+            </div>
+            <section class="slider offset">
+                <div class="slider-container">
+                    <button class="slider-prev btn-reset" aria-label="Предыдущий слайд">‹</button>
+                    <div class="sliders-wrapper">
+                        <div class="slider-track">
+                            <div class="slider-slide">
+                                <picture>
+                                    <source media="(max-width: 475px)" srcset="img/sliderRowM.jpg">
+                                    <source media="(min-width: 476px)" srcset="img/image1.jpg">
+                                    <img class="hero-image" src="img/image1.jpg" alt="Подача блюда на столе с приборами">
+                                </picture>
+                            </div>
+                            <div class="slider-slide">
+                                <img src="img/image2.jpg" alt="Кофейный стаканчик на сером фоне">
+                            </div>
+                            <div class="slider-slide">
+                                <img src="img/image3.jpg" alt="Разнообразие сладостей">
+                            </div>
+                            <div class="slider-slide">
+                                <img src="img/image4.jpg" alt="Вид кафе с улицы">
+                            </div>
+                            <div class="slider-slide">
+                                <img src="img/image5.jpg" alt="Оформление салата из списка меню">
+                            </div>
+                            <div class="slider-slide">
+                                <img src="img/image6.jpg" alt="Приготовление блюд на кухне">
+                            </div>
+                            <div class="slider-slide">
+                                <img src="img/image7.jpg" alt="Хлеб в тарелке">
+                            </div>
+                            <div class="slider-slide">
+                                <img src="img/image8.jpg" alt="Разлив коктейлей">
+                            </div>
+                            <div class="slider-slide">
+                                <img src="img/image9.jpg" alt="Оформление заказа на столе клиента">
+                            </div>
+                        </div>
+                    </div>
+                    <button class="slider-next btn-reset" aria-label="Следующий слайд">›</button>
+                </div>
+                <div class="slider-dots">
+                    <button class="dot active btn-reset" aria-label="Слайд 1"></button>
+                    <button class="dot btn-reset" aria-label="Слайд 2"></button>
+                    <button class="dot btn-reset" aria-label="Слайд 3"></button>
+                    <button class="dot btn-reset" aria-label="Слайд 4"></button>
+                    <button class="dot btn-reset" aria-label="Слайд 5"></button>
+                    <button class="dot btn-reset" aria-label="Слайд 6"></button>
+                    <button class="dot btn-reset" aria-label="Слайд 7"></button>
+                    <button class="dot btn-reset" aria-label="Слайд 8"></button>
+                    <button class="dot btn-reset" aria-label="Слайд 9"></button>
+                </div>
+            </section>
+            <section class="often-questions offset">
+                <div class="section-container">
+                    <h2 class="often-questions-title">Частые вопросы</h2>
+                    <div class="accordion">
+                        <div class="accordion-item">
+                            <button class="accordion-header btn-reset" id="accordion-btn-1" aria-expanded="false" aria-controls="accordion-content-1">
+                            Часы работы
+                        </button>
+                            <div class="accordion-content" id="accordion-content-1" role="region" aria-labelledby="accordion-btn-1" hidden>
+                                <p class="desc accordion-descr">Пн&mdash;Чт 10:00&ndash;22:00 &middot; Пт&mdash;Сб 10:00&ndash;23:00 &middot; Вс&nbsp;11:00&ndash;21:00</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header btn-reset" id="accordion-btn-2" aria-expanded="false" aria-controls="accordion-content-2">
+                            Как добраться
+                        </button>
+                            <div class="accordion-content" id="accordion-content-2" role="region" aria-labelledby="accordion-btn-2" hidden>
+                                <p class="desc accordion-descr">м. Тверская, 5&nbsp;минут пешком. Вход со&nbsp;двора, домофон&nbsp;42.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header btn-reset" id="accordion-btn-3" aria-expanded="false" aria-controls="accordion-content-3">
+                            Детям и&nbsp;особые пожелания
+                        </button>
+                            <div class="accordion-content" id="accordion-content-3" role="region" aria-labelledby="accordion-btn-3" hidden>
+                                <p class="desc accordion-descr">Детское меню и&nbsp;стульчики. Сообщите об&nbsp;аллергиях в&nbsp;форме бронирования.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="booking-section offset" id="booking-form">
+                <div class="flex booking-container">
+                    <h2 class="booking-title">Бронирование стола</h2>
+                    <p class="desc booking-descr">Заполните поля&nbsp;&mdash; перезвоним для подтверждения.</p>
+                    <form class="booking-form flex" id="booking-form-element" novalidate>
+                        <div class="form-field">
+                            <label for="first-name" class="form-label">Имя</label>
+                            <input type="text" id="first-name" name="first-name" class="form-input" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="last-name" class="form-label">Фамилия</label>
+                            <input type="text" id="last-name" name="last-name" class="form-input" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="phone" class="form-label">Телефон</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" required>
+                        </div>
+
+                        <button type="submit" class="submit-btn btn btn-reset">Отправить</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <div class="modal-overlay" id="success-modal" hidden>
+        <div class="modal flex">
+            <h2 class="modal-title">Заявка отправлена</h2>
+            <p class="desc modal-descr">Спасибо! Мы&nbsp;свяжемся с&nbsp;Вами в&nbsp;ближайшее время для подтверждения брони.</p>
+            <button class="modal-btn btn btn-reset">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="main.js" defer></script>
+</body>
+
+</html>
